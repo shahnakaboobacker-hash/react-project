@@ -1,0 +1,6 @@
+ 
+    .head{color: rgb(129, 90, 53); text-align: center; font-style:italic}
+    .par{text-align:justify; font-style:italic; padding: 20px; font-size: 1.2rem; line-height: 1.5;}
+    .secpara{font-style: italic; padding: 20px; line-height: 1cm; text-align: left;}
+    .smlftr{background-color: #f1dfc4; padding: 12px 0; border-top: 1px solid #d2bfa6;}
+    .sty{margin: 0; color: #6b4c32; font-size: 0.9rem; font-style: italic;}

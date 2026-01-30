@@ -1,0 +1,14 @@
+    .centered {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-style: italic;
+}
+
+.imge {width:100%; height:700px;}
+
+.hdg {color: rgba(237, 235, 233, 1); font-size: 400%;}
+.prr{color: rgba(237, 235, 233, 1); font-size: 150%;}
+
+.btt{color: rgb(129, 90, 53); font-size: 30px;}

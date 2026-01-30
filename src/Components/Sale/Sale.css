@@ -1,0 +1,25 @@
+.sale-text {
+  font-style: italic;
+  text-align: center;
+  font-size: 60px;
+  padding: 30px;
+}
+
+/* Dark card text */
+.dark-bg {
+  background-color: rgb(129, 90, 53);
+  color: wheat;
+}
+
+/* Light card text */
+.light-bg {
+  background-color: wheat;
+  color: rgb(129, 90, 53);
+}
+
+/* Responsive text size */
+/* @media (max-width: 768px) {
+  .sale-text {
+    font-size: 40px;
+  }
+} */

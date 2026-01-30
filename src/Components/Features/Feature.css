@@ -1,0 +1,15 @@
+.headi {
+  font-style: italic;
+  text-align: center;
+}
+
+.prg {
+  text-align: center;
+  padding: 10px;
+}
+
+.Imge {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+}
